@@ -37,6 +37,10 @@ But an error is thrown.
 
 **Your Answer:**
 
+1. The error that is being thrown in the code above is a `TypeError`, 
+2. 
+3. 
+
 ## Question 2: event.target vs event.currentTarget
 
 Consider this HTML:
@@ -60,6 +64,7 @@ div.addEventListener('click', (event) => {
 When a user clicks the button, both `event.target` and `event.currentTarget` are logged. Explain what each property represents in this scenario and why they might be different.
 
 **Your Answer:**
+When a user clicks on the button, 
 
 ## Question 3: Creating Elements Dynamically
 
@@ -95,7 +100,7 @@ document.body.append(productCard);
 However, when the page loads and the code is executed, the user isn't able to see the image, product name or product price. What is the issue with this code?
 
 **Your Answer:**
-
+The issue with the code is that  the `img`,  `h3`, and `p`  elements were not appended to the  div  parent element. First the  productImage ,  productName , and  productPrice  need to be appended to  productCard , making them its children elements. Lastly, we can write  productCard.append(productImage, productName, productPrice)  before  document.body.append(productCard)  to ensure it's appended correctly.
 
 ## Question 4: Event Delegation and event.target.closest()
 
